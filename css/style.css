@@ -872,3 +872,29 @@ visibility:hidden;
 
 }
 
+/*=========================
+    GLOBAL RESPONSIVE
+=========================*/
+
+*{
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    overflow-x:hidden;
+}
+
+img{
+    max-width:100%;
+    display:block;
+}
+
+.container{
+    width:min(90%,1200px);
+    margin:auto;
+}
+
