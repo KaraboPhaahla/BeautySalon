@@ -1,0 +1,267 @@
+/*=========================
+        ABOUT HERO
+==========================*/
+
+
+.about-hero{
+
+    min-height:45vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+
+
+    background:
+
+    linear-gradient(
+    rgba(250,218,221,.8),
+    rgba(255,248,251,.9)
+    ),
+
+    url("../images/hero/about.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+
+.about-hero h1{
+
+    font-size:5rem;
+
+}
+
+/*=========================
+          STORY
+==========================*/
+
+
+.story{
+
+    background:white;
+
+}
+
+
+
+.story-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    align-items:center;
+
+    gap:70px;
+
+}
+
+
+
+.story-image img{
+
+    border-radius:35px;
+
+    box-shadow:var(--shadow);
+
+}
+
+
+
+.story-text h2{
+
+    font-size:4rem;
+
+    margin:20px 0;
+
+}
+
+/*=========================
+      MISSION
+==========================*/
+
+
+.mission{
+
+    background:#fff8fb;
+
+}
+
+
+
+.mission-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:35px;
+
+}
+
+
+
+.mission-card{
+
+    padding:45px;
+
+    text-align:center;
+
+}
+
+
+
+.mission-card i{
+
+    font-size:3rem;
+
+    color:var(--gold);
+
+    margin-bottom:20px;
+
+}
+
+
+
+.mission-card h3{
+
+    font-size:2.5rem;
+
+}
+
+/*=========================
+          TEAM
+==========================*/
+
+
+.team-section{
+
+    background:white;
+
+}
+
+
+
+.team-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:35px;
+
+}
+
+
+
+.team-card{
+
+    overflow:hidden;
+
+    border-radius:25px;
+
+    box-shadow:var(--shadow);
+
+    background:white;
+
+}
+
+
+
+.team-card img{
+
+    height:350px;
+
+    object-fit:cover;
+
+}
+
+
+
+.team-info{
+
+    text-align:center;
+
+    padding:25px;
+
+}
+
+
+
+.team-info h3{
+
+    font-size:2.4rem;
+
+}
+
+
+.team-info p{
+
+    color:#777;
+
+}
+
+/*=========================
+      CONTACT INFO
+==========================*/
+
+
+.contact-info{
+
+    background:#fff8fb;
+
+}
+
+
+
+.contact-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:35px;
+
+}
+
+
+
+.hours-card,
+.location-card{
+
+    padding:45px;
+
+    text-align:center;
+
+}
+
+
+
+.hours-card i,
+.location-card i{
+
+    font-size:3rem;
+
+    color:var(--gold);
+
+    margin-bottom:20px;
+
+}
+
+
+
+.hours-card h3,
+.location-card h3{
+
+    font-size:2.5rem;
+
+    margin-bottom:20px;
+
+}

@@ -1,0 +1,315 @@
+/*=========================
+        SERVICES HERO
+==========================*/
+
+
+.services-hero{
+
+    min-height:45vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    background:
+
+    linear-gradient(
+    rgba(255,218,221,.8),
+    rgba(255,248,251,.9)
+    ),
+
+    url("../images/services/banner.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+}
+
+
+.services-hero h1{
+
+    font-size:5rem;
+
+}
+
+
+.services-hero p{
+
+    max-width:650px;
+
+    margin:auto;
+
+}
+
+/*=========================
+      SERVICE CARDS
+==========================*/
+
+
+.service-page-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:35px;
+
+}
+
+
+
+.service-box{
+
+    background:white;
+
+    border-radius:25px;
+
+    overflow:hidden;
+
+    box-shadow:var(--shadow);
+
+}
+
+
+
+.service-box img{
+
+    height:280px;
+
+    object-fit:cover;
+
+}
+
+
+
+.service-box div{
+
+    padding:30px;
+
+}
+
+
+
+.service-box h3{
+
+    font-size:2.5rem;
+
+}
+
+
+
+.service-box span{
+
+    display:block;
+
+    color:var(--secondary);
+
+    font-weight:600;
+
+    margin:15px 0;
+
+}
+
+/*=========================
+          GALLERY
+==========================*/
+
+
+.gallery-section{
+
+    background:#fff8fb;
+
+}
+
+
+
+.gallery-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:25px;
+
+}
+
+
+
+.gallery-card{
+
+    height:320px;
+
+    overflow:hidden;
+
+    border-radius:25px;
+
+    box-shadow:var(--shadow);
+
+    position:relative;
+
+}
+
+
+
+.gallery-card img{
+
+    width:100%;
+
+    height:100%;
+
+    object-fit:cover;
+
+    transition:.5s;
+
+}
+
+
+
+.gallery-card:hover img{
+
+    transform:scale(1.12);
+
+}
+
+.gallery-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:rgba(183,110,121,.55);
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    opacity:0;
+
+    transition:.4s;
+
+}
+
+
+
+.gallery-overlay i{
+
+    color:white;
+
+    font-size:3rem;
+
+}
+
+
+
+.gallery-card:hover .gallery-overlay{
+
+    opacity:1;
+
+}
+
+/*=========================
+        BOOKING FORM
+==========================*/
+
+
+.booking-section{
+
+    background:white;
+
+}
+
+
+
+.booking-form{
+
+    max-width:700px;
+
+    margin:auto;
+
+    display:grid;
+
+    gap:20px;
+
+}
+
+
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea{
+
+
+    width:100%;
+
+    padding:16px;
+
+    border:1px solid #ddd;
+
+    border-radius:15px;
+
+    font-family:'Poppins';
+
+}
+
+
+
+.booking-form textarea{
+
+    height:150px;
+
+    resize:none;
+
+}
+
+.form-note{
+
+    text-align:center;
+
+    color:#777;
+
+    font-size:.9rem;
+
+    margin-top:10px;
+
+}
+
+.form-note{
+
+    margin-top:20px;
+
+    text-align:center;
+
+    font-weight:500;
+
+    transition:.3s;
+
+}
+
+
+.form-note.success{
+
+    color:#B76E79;
+
+}
+
+
+.form-note.error{
+
+    color:red;
+
+}
+
+.booking-form button:disabled{
+
+    opacity:.7;
+
+    cursor:not-allowed;
+
+}
